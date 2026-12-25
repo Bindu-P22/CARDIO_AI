@@ -160,5 +160,19 @@ CardioAI is an academic research prototype developed for educational purposes. I
 ## Author
 
 **M.Tech – Data Science**
+## 📸 Application Screenshots
+
+### 1. ECG Assessment – Prediction Dashboard
+![Prediction Dashboard](screenshots/prediction_dashboard.png)
+
+### 2. Model Performance Dashboard
+![Model Performance](screenshots/model_performance.png)
+
+### 3. Explainable AI – SHAP Analysis
+![Explainable AI](screenshots/explainable_ai.png)
+
+### 4. About Project
+![About Project](screenshots/about_project.png)
+
 
 GitHub: https://github.com/Bindu-P22/CARDIO_AI
