@@ -1,22 +1,33 @@
-
 # CardioAI – AI-Based Early Detection of Cardiac Arrhythmia
 
-## Project Overview
-CardioAI is a machine learning-based healthcare
-project developed to classify cardiovascular
-conditions using ECG-related clinical features.
+**Explainable AI-Based ECG Classification Using Machine Learning**
 
-The system provides an interactive dashboard
-for predictions, model performance evaluation,
-and explainable AI.
+## Project Overview
+
+CardioAI is a machine learning-based healthcare project designed to support the early identification of cardiac conditions using ECG-related clinical features.
+
+The system applies multiple machine learning algorithms to classify input data into six cardiovascular categories and provides an interactive dashboard for prediction, model performance analysis, and explainability.
+
+This project was developed as part of an M.Tech Data Science academic project.
+
+## Problem Statement
+
+Cardiovascular diseases are a major global health concern. Early identification of abnormal cardiac patterns can support timely clinical evaluation.
+
+CardioAI explores the use of machine learning techniques to analyse ECG-related features and classify different cardiac conditions.
 
 ## Project Objectives
-- Early identification of cardiac abnormalities.
-- Classification of six cardiovascular categories.
-- Comparison of machine learning algorithms.
-- Explainable AI-based feature importance analysis.
 
-## Disease Categories
+- Develop a machine learning-based cardiac classification system.
+- Compare the performance of multiple classification algorithms.
+- Provide an interactive prediction dashboard.
+- Explain model predictions using SHAP.
+- Present model evaluation results through visualizations.
+
+## Classification Categories
+
+The system supports six output categories:
+
 1. Normal
 2. Cardiac Arrhythmia
 3. Coronary Heart Disease
@@ -24,48 +35,130 @@ and explainable AI.
 5. Stroke-related ECG Patterns
 6. Heart Failure
 
+## Technologies Used
+
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib and Seaborn
+- SHAP
+- Joblib
+
 ## Machine Learning Models
+
+The following algorithms were implemented and evaluated:
+
 - Random Forest
 - Support Vector Machine (SVM)
 - Multi-Layer Perceptron (MLP)
 
-## Technologies Used
-- Python
-- Streamlit
-- Pandas
-- NumPy
-- Scikit-learn
-- Matplotlib
-- SHAP
-
 ## Model Performance
+
+Previously obtained experimental results:
+
 | Model | Test Accuracy |
 |---|---:|
 | Random Forest | 99.80% |
 | SVM | 98.92% |
 | MLP | 98.65% |
 
+Random Forest achieved the highest reported test accuracy.
+
+*Note: These are experimental results from the project's evaluation. They do not represent validated clinical performance.*
+
+## Explainable AI
+
+SHAP (SHapley Additive exPlanations) is incorporated to help interpret model predictions and understand the contribution of input features.
+
 ## Application Features
-- Prediction Dashboard
-- Model Performance Dashboard
-- Explainable AI
-- About Project
 
-## How to Run
+- ECG-based classification dashboard
+- Model performance comparison
+- Prediction results
+- SHAP-based feature explanations
+- Interactive Streamlit interface
 
-1. Clone this repository.
-2. Install dependencies:
+## Dataset
 
-   pip install -r requirements.txt
+The project uses a multi-class ECG clinical feature dataset.
 
-3. Run the application:
+The dataset CSV files are not included in this repository. Obtain the dataset from its original source and place the required file in the `dataset` folder.
 
-   streamlit run app.py
+Expected dataset path:
+
+`dataset/ECG_MultiClass_dataset.csv`
+
+Please follow the original dataset's licensing and usage conditions.
+
+## Installation and Execution
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Bindu-P22/CARDIO_AI.git
+cd CARDIO_AI
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the environment
+
+Windows PowerShell:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Add the dataset
+
+Place the required dataset file in:
+
+`dataset/ECG_MultiClass_dataset.csv`
+
+### 6. Run the application
+
+```bash
+streamlit run app.py
+```
+
+Open the local URL displayed in your terminal.
+
+## Project Structure
+
+```text
+CARDIO_AI/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── dataset/
+│
+├── models/
+│
+├── outputs/
+│
+└── Python scripts
+```
 
 ## Disclaimer
-This project is developed for academic and
-educational purposes. It is not intended to
-replace professional medical diagnosis.
+
+CardioAI is an academic research prototype developed for educational purposes. It is not a medical diagnostic tool and must not be used as a substitute for professional medical advice, diagnosis, or treatment.
 
 ## Author
-P Bindu Priya
+
+**M.Tech – Data Science**
+
+GitHub: https://github.com/Bindu-P22/CARDIO_AI
